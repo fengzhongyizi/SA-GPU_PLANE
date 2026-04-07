@@ -1,0 +1,6 @@
+Bottom        1.0 Bottom.qml
+BottomButton  1.0 BottomButton.qml
+SidePanel     1.0 SidePanel.qml
+SignalDetail  1.0 SignalDetail.qml
+Toast         1.0 Toast.qml
+VideoDisplay  1.0 VideoDisplay.qml

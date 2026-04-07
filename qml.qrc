@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/main.qml</file>
+        <file>qml/applicationWindow/VideoDisplay.qml</file>
+        <file>qml/applicationWindow/qmldir</file>
+        <file>qml/applicationWindow/Bottom.qml</file>
+        <file>qml/applicationWindow/BottomButton.qml</file>
+        <file>qml/applicationWindow/SidePanel.qml</file>
+        <file>qml/applicationWindow/SignalDetail.qml</file>
+        <file>qml/applicationWindow/Toast.qml</file>
+    </qresource>
+</RCC>
